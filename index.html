@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -52,8 +51,6 @@
     @keyframes glowPulse{50%{transform:scale(1.16);opacity:.65}}
     .cake{position:relative;width:190px;height:150px;margin-top:29px;filter:drop-shadow(0 13px 8px rgba(170,105,137,.14));animation:cakeFloat 3.5s ease-in-out infinite}
     @keyframes cakeFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
-    .heart-tree{position:relative;margin:-1px auto 3px;width:max-content;max-width:100%;overflow:hidden;color:#d979a5;text-align:center;white-space:pre;font:clamp(14px,3.2vw,20px)/1.12 "Segoe UI Emoji","Apple Color Emoji",sans-serif;text-shadow:0 4px 12px rgba(217,121,165,.18);filter:drop-shadow(0 3px 5px rgba(217,121,165,.1));animation:treeSway 4s ease-in-out infinite}
-    @keyframes treeSway{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}
     .cake-top{position:absolute;top:43px;left:12px;width:166px;height:42px;border-radius:50%;background:#fff3f7;border:3px solid #f4c9d9;z-index:3}
     .cake-side{position:absolute;top:62px;left:15px;width:160px;height:69px;border-radius:0 0 22px 22px;background:linear-gradient(90deg,#e99fbd,#f7c5d8 48%,#e99fbd);border:3px solid #e9a8c2;border-top:0;z-index:2}
     .cake-icing{position:absolute;top:55px;left:15px;width:160px;height:27px;border-radius:0 0 50% 50%;background:#fff7fa;z-index:4;clip-path:polygon(0 0,100% 0,100% 55%,91% 100%,82% 57%,72% 100%,61% 60%,51% 100%,40% 60%,30% 100%,19% 58%,9% 100%,0 65%)}
@@ -681,14 +678,6 @@
             <div class="berry one"></div><div class="berry two"></div><div class="sprinkle a"></div><div class="sprinkle b"></div><div class="cake-plate"></div>
           </div>
         </div>
-        <pre class="heart-tree" aria-label="Pohon dari emoji hati">       💗💖💗
-     💕💗💖💗💕
-   💗💞💗💖💗💞💗
- 💕💗💖💗💞💗💖💗💕
-       💗💗💗
-       💗💗💗
-      🩷💗🩷
-     🩷🩷🩷🩷</pre>
         <img class="surprise-gif" src="https://media.giphy.com/media/Jr4is4tFFAHEwZc7VG/giphy.gif" alt="Animasi ucapan ulang tahun" />
         <div class="character-pair">
           <img src="https://stickershop.line-scdn.net/stickershop/v1/product/20622717/LINEStorePC/main.png?v=1" alt="Karakter pilihan" />
@@ -1137,48 +1126,53 @@
         'masih di sana kan? jangan menghilang lama-lama, aku tunggu kabar kamu yaa'
       ];
       const openingConversation=()=>[
-        {side:'left',text:`ADEEEEE!! HALOOOOOO!! 🥳💗💗`},
+        {side:'left',text:'ADEEEEE!! HALOOOOOOO!! 🥳💗💗'},
         {side:'right',text:'HAIII CAYANGGGG!! 😭💗'},
-        {side:'left',text:'akhirnya hari yang ditunggu-tunggu dateng jugaaa!!'},
+        {side:'left',text:'hehehe lagi apa iniii? boleh ganggu sebentarr nggakkk? 🤭'},
+        {side:'right',text:'lagi santai kokkk, kenapaa nihh? 👀'},
+        {side:'left',text:'nggak kenapa-kenapa sih… cuma ada seseorang yang hari ini spesial bangettt.'},
+        {side:'right',text:'siapaaa tuh kira-kira wkwkwk'},
+        {side:'left',text:'YA ADE LAHHH!! MASA NGGAK TAU 😭💗'},
         {side:'left',text:'HAPPY BIRTHDAYYYY, ADEEE TERCINTAAA!! 🎂🎉🎊'},
-        {side:'right',text:'WAAAA MAKASIIIH BANYAKKK!! 🥹💕'},
-        {side:'left',text:'SELAMAT ULANG TAHUN KE-15 YAAAAAA!! SEMOGA HARI INI SERUU BANGET!!'},
-        {side:'left',text:'semoga ade selalu sehat, panjang umur, hati selalu tenang, dan dikelilingi orang-orang baik yaaa 🩷'},
-        {side:'right',text:'aamiiinnn, doain terus yaaa hehe'},
-        {side:'left',text:'PASTIII!! semoga semua yang lagi ade usahakan pelan-pelan berhasil satu per satu.'},
-        {side:'left',text:'kalau ada mimpi yang belum tercapai, jangan buru-buru nyerah yaa. perjalanan ade masih panjanggg ✨'},
-        {side:'right',text:'jadi terharu akuuu 😭'},
-        {side:'left',text:'jangan nangis duluuuu, nanti maskaranya luntur wkwkwk 😭😂'},
-        {side:'right',text:'WKWKWK NGGAK PAKE MASKARA WOIII'},
-        {side:'left',text:'HAHAHAHA ketawain dulu bentar, biar ulang tahunnya nggak teganggg 🤣'},
-        {side:'left',text:'nih aku bawain kue virtual buat adeee 🎂🕯️'},
-        {side:'left',text:'tiup lilinnya duluuu, jangan lupa ucapin permohonan di hati yaa'},
-        {side:'right',text:'*tiup lilin* FUUUUHHH!! 🎂💨'},
-        {side:'left',text:'YEEEEYYY!! SEMOGA TERKABULLL!! 🎉🎉🎉'},
-        {side:'left',text:'aku juga bikinin pohon hati khusus buat adeee:'},
-        {side:'left',text:`       💗💖💗
-     💕💗💖💗💕
-   💗💞💗💖💗💞💗
- 💕💗💖💗💞💗💖💗💕
-       💗💗💗
-       💗💗💗
-      🩷💗🩷
-     🩷🩷🩷🩷`},
-        {side:'right',text:'LUCUUUU BANGET POHONNYAAA 😭💗💗'},
-        {side:'left',text:'semua hatinya buat ade hari iniii hehe. satu pohon penuh sayanggg 🌳💞'},
-        {side:'left',text:'pokoknya jangan lupa makan yang enak, minum air putih, dan istirahat juga yaa!'},
-        {side:'right',text:'siappp, nanti makan yang enakkk 😋'},
-        {side:'left',text:'nah gitu donggg. hari spesial harus dirayain walau sederhana.'},
-        {side:'left',text:'aku berharap tahun ini jadi tahun yang lebih ringan, lebih bahagia, dan penuh kejutan baik buat ade.'},
-        {side:'right',text:'makasih ya udah inget dan ngucapin sepanjang iniii 🥺'},
-        {side:'left',text:'mana mungkin lupa donggg!! hari ini kan hari lahir orang spesial 💗'},
-        {side:'left',text:'nih stiker dulu biar makin rameee 😚',imageUrl:STICKER_GIFS[0]},
-        {side:'right',text:'HAHAHA GEMES BANGETTT 😭'},
-        {side:'left',text:'terus satu lagi buat penutup sesi pertamaaa!!',imageUrl:STICKER_GIFS[7]},
-        {side:'right',text:'WKWKWK TERIMA KASIH CAYANGGG 🫶'},
-        {side:'left',text:'sama-samaaa, adeee. jangan lupa senyum hari iniii!!'},
-        {side:'left',text:'sekali lagi: HAPPY BIRTHDAY ADEEE TERCINTAAAA!! 💖🎂🎉'},
-        {side:'right',text:'AAMIIINNN!! makasih banyakkk, aku seneng bangettt!! 💗💗'}
+        {side:'right',text:'WAAAAA MAKASIIIH BANYAKKK!! 🥹💕'},
+        {side:'left',text:'SELAMAT ULANG TAHUN KE-15 YAAAAAA!! semoga hari ini jadi hari yang seruuu banget buat adeee!!'},
+        {side:'right',text:'hehehe aamiin, makasih udah inget yaaa 🥺'},
+        {side:'left',text:'mana mungkin lupaaa donggg. hari ini tanggal yang harus dirayain! 💗'},
+        {side:'left',text:'semoga ade selalu sehat, panjang umur, dan hatinya selalu punya alasan buat bahagia yaaa.'},
+        {side:'right',text:'aamiiinnn… doain terus ya cayanggg'},
+        {side:'left',text:'PASTIII!! semoga semua yang ade usahakan pelan-pelan menemukan jalannya.'},
+        {side:'left',text:'kalau ada rencana yang belum berhasil, jangan langsung merasa gagal yaa. satu-satu aja, nggak perlu buru-buru.'},
+        {side:'right',text:'jadi terharu akuuu 😭💗'},
+        {side:'left',text:'ehh jangan nangis duluuu, aku belum selesai ngomong nihh wkwkwk'},
+        {side:'right',text:'HAHAHA iya iyaaa, aku dengerinnn'},
+        {side:'left',text:'semoga ade selalu dikelilingi orang baik, dipertemukan sama banyak kesempatan bagus, dan dijauhkan dari hal yang bikin sedih.'},
+        {side:'left',text:'semoga urusan sekolah, keluarga, pertemanan, dan semua cita-cita ade dimudahkan yaaa ✨'},
+        {side:'right',text:'aamiinnn paling serius buat semua doa ituuu'},
+        {side:'left',text:'terus jangan lupa bangga sama diri sendiri. hal kecil yang ade capai juga tetap berarti.'},
+        {side:'right',text:'aku bakal inget itu. makasih yaa udah nyemangatin'},
+        {side:'left',text:'sekarang bagian pentingnya… aku bawain kue virtual buat adeee 🎂🕯️'},
+        {side:'right',text:'WAAAA KUEE!! kelihatannya enak nggak nihh 😭'},
+        {side:'left',text:'jelass enak donggg, ini kue spesial ulang tahun orang spesial hehe'},
+        {side:'left',text:'ayo tiup lilinnya duluuu. jangan lupa simpan satu harapan baik di hati yaa.'},
+        {side:'right',text:'okeeyyy… FUUUUHHH!! 🎂💨'},
+        {side:'left',text:'YEEEEYYY!! semoga harapannya satu per satu jadi nyataaa!! 🎉🎉'},
+        {side:'right',text:'WKWKWK makasih, berasa dirayain beneran'},
+        {side:'left',text:'memang harus dirayain donggg. walaupun sederhana, semoga tetap terasa hangat.'},
+        {side:'left',text:'aku juga punya sedikit kejutan lagi buat adeee 😚',imageUrl:STICKER_GIFS[0]},
+        {side:'right',text:'IH GEMES BANGETTT!! 😭💗'},
+        {side:'left',text:'satu lagi yaaa, biar makin rame suasana ulang tahunnyaaa',imageUrl:STICKER_GIFS[7]},
+        {side:'right',text:'HAHAHA lucuuu, stiker yang ini juga aku sukaaa'},
+        {side:'left',text:'pokoknya hari ini makan yang enak, minum air putih, foto-foto kalau mau, dan nikmatin harinya yaa.'},
+        {side:'right',text:'siappp! nanti aku cari makanan enakkk 😋'},
+        {side:'left',text:'nahh gitu donggg. jangan lupa istirahat juga, jangan terlalu capek.'},
+        {side:'left',text:'kalau nanti ada hal baik sekecil apa pun, semoga ade sempat sadar dan ikut mensyukurinya.'},
+        {side:'right',text:'makasih yaaa, pesannya panjang banget tapi aku baca semuanya 🥺'},
+        {side:'left',text:'aku sengaja bikin panjang, soalnya doa baik buat ade nggak cukup cuma satu-dua kalimat.'},
+        {side:'right',text:'aku jadi senyum-senyum sendiri bacanyaaa 😭💕'},
+        {side:'left',text:'itu tujuan utamanyaaa hehe. semoga senyumnya awet sampai malam nanti.'},
+        {side:'left',text:'sekali lagi, selamat ulang tahun adeee tercintaaa. semoga umur baru ini bawa banyak cerita indah.'},
+        {side:'right',text:'AAMIIINNN!! makasih banyak cayanggg, aku seneng bangettt!! 💗💗'},
+        {side:'left',text:'sama-samaaa!! happy birthday sekali lagiii!! jangan lupa bahagia hari iniii 🫶🎂'}
       ];
       const anonymousConversation=[
         {side:'left',text:'Hai! Selamat datang di Anonymous Chat.'},
@@ -1326,14 +1320,14 @@
         const replayPlayback=!!options.replayPlayback;
         typingEl.classList.toggle('right',side==='right');typingEl.classList.add('show');chatWallpaper.scrollTo({top:chatWallpaper.scrollHeight,behavior:'smooth'});
         const cleanText=String(text??'');
-        await wait(replayPlayback?Math.min(260,90+cleanText.length*1.2):650+Math.min(900,cleanText.length*5));if(token!==chatSequenceToken)return false;
+        await wait(options.humanPace?1250+Math.random()*1650:(replayPlayback?Math.min(420,140+cleanText.length*1.8):650+Math.min(900,cleanText.length*5)));if(token!==chatSequenceToken)return false;
         typingEl.classList.remove('show','right');
         const sentAt=Number(options.sentAt)>0?Number(options.sentAt):Date.now();
         const row=appendMessage('',side,{store:false,id:options.id,trackStreak:false,aiGenerated:!!options.aiGenerated,replyTo:options.replyTo||'',ruleId:options.ruleId||'',sentAt,reaction:options.reaction||''});
         const content=row.querySelector('.message-content'),time=row.querySelector('.time');time.textContent='';
         if(options.media)drawMedia(content,options.media);
         const typedText=document.createElement('span');typedText.className='typing-text';if(cleanText)content.appendChild(typedText);
-        const chars=Array.from(cleanText);for(let i=0;i<chars.length;i++){if(token!==chatSequenceToken){row.remove();return false;}typedText.textContent+=chars[i];if(i%4===0)chatWallpaper.scrollTo({top:chatWallpaper.scrollHeight,behavior:'auto'});await wait(replayPlayback?7:19);}
+        const chars=Array.from(cleanText);for(let i=0;i<chars.length;i++){if(token!==chatSequenceToken){row.remove();return false;}typedText.textContent+=chars[i];if(i%4===0)chatWallpaper.scrollTo({top:chatWallpaper.scrollHeight,behavior:'auto'});await wait(replayPlayback?(options.humanPace?42+Math.random()*38:7):(options.humanPace?42+Math.random()*38:19));}
         typedText.classList.remove('typing-text');
         if(options.url&&cleanText){const a=document.createElement('a');a.className='message-link';a.href=options.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=cleanText;typedText.replaceWith(a);}
         if(options.imageUrl)drawRemoteImage(content,options.imageUrl,cleanText||'Foto dalam pesan');
@@ -1345,16 +1339,14 @@
         }
         chatWallpaper.scrollTo({top:chatWallpaper.scrollHeight,behavior:'smooth'});return row;
       }
-      async function playScript(items,options={}){const token=++chatSequenceToken;conversationBusy=true;setComposerEnabled(false);for(const item of items){const completed=await typeMessage(item.text,item.side,token,{...item,replayPlayback:!!options.replayPlayback,trackStreak:options.trackStreak!==false&&item.trackStreak!==false});if(!completed)return;await wait(options.replayPlayback?150:430);if(token!==chatSequenceToken)return;}if(token!==chatSequenceToken)return;typingEl.classList.remove('show','right');conversationBusy=false;activeThread().started=true;setComposerEnabled(true);saveState();renderDMLists();$('messageInput').focus({preventScroll:true});}
+      async function playScript(items,options={}){const token=++chatSequenceToken;conversationBusy=true;setComposerEnabled(false);for(let index=0;index<items.length;index++){const item=items[index];const completed=await typeMessage(item.text,item.side,token,{...item,humanPace:!!options.humanPace,replayPlayback:!!options.replayPlayback,trackStreak:options.trackStreak!==false&&item.trackStreak!==false});if(!completed)return;const next=items[index+1];const pause=options.replayPlayback?(next&&next.side!==item.side?1750+Math.random()*2200:1100+Math.random()*1700):(options.humanPace?(next&&next.side!==item.side?1900+Math.random()*2400:1200+Math.random()*1900):430);await wait(pause);if(token!==chatSequenceToken)return;}if(token!==chatSequenceToken)return;typingEl.classList.remove('show','right');conversationBusy=false;activeThread().started=true;setComposerEnabled(true);saveState();renderDMLists();$('messageInput').focus({preventScroll:true});}
       function renderThread(){resetConversation();activeThread().messages.forEach(m=>appendMessage(m.text,m.side,{store:false,id:m.id,url:m.url,imageUrl:m.imageUrl,media:m.media,reaction:m.reaction,aiGenerated:m.aiGenerated,replyTo:m.replyTo,ruleId:m.ruleId,sentAt:m.sentAt}));if(activeThread().ended){const n=document.createElement('div');n.className='ended-note';n.textContent='Chat sudah diakhiri';chatWallpaper.insertBefore(n,typingEl);}setComposerEnabled(true);}
       function refreshDateLabels(){chatWallpaper.querySelectorAll('.date-divider span[data-sent-at]').forEach(label=>{label.textContent=formatMessageDate(Number(label.dataset.sentAt)||Date.now());});renderDMLists();}
       function startActiveThread(){
         const t=activeThread();if(t.messages.length){renderThread();return;}
         if(t.kind==='sample'){
-          const items=openingConversation();const now=Date.now();const startOfToday=new Date();startOfToday.setHours(0,0,0,0);
-          const span=Math.min(Math.max(0,now-startOfToday.getTime()),Math.max(0,(items.length-1)*45000));
-          items.forEach((item,index)=>{item.sentAt=now-span+(items.length>1?index*span/(items.length-1):0);});
-          playScript(items,{trackStreak:false,replayPlayback:true});
+          const items=openingConversation();
+          playScript(items,{trackStreak:false,humanPace:true});
         }else if(t.kind==='anonymous')playScript(anonymousConversation,{trackStreak:false});
         else playScript([{side:'left',text:t.welcome||`haiii!! aku ${t.name}. selamat ulang tahun yaaa! ♡`,sentAt:Date.now()}]);
       }
@@ -1408,9 +1400,9 @@
           if(token!==chatSequenceToken)break;
           const savedMessage=thread.messages[index];
           const original={...savedMessage,media:savedMessage.media?{...savedMessage.media}:null};
-          const row=await typeMessage(original.text,original.side,token,{...original,store:false,trackStreak:false,replayPlayback:true});
+          const row=await typeMessage(original.text,original.side,token,{...original,store:false,trackStreak:false,replayPlayback:true,humanPace:true});
           if(!row||token!==chatSequenceToken)break;
-          if(index<thread.messages.length-1)await wait(115);
+          if(index<thread.messages.length-1){const next=thread.messages[index+1];await wait(next&&next.side!==original.side?1750+Math.random()*2200:1100+Math.random()*1700);}
         }
         if(token!==chatSequenceToken)return;
         if(thread.ended){const note=document.createElement('div');note.className='ended-note';note.textContent='Chat sudah diakhiri';chatWallpaper.insertBefore(note,typingEl);}
@@ -1969,8 +1961,9 @@
             archived=await exportCurrentChatImage({silent:true,filenamePrefix:'arsip-sebelum-reset'});
             if(!archived&&!confirm('Arsip JPG gagal dibuat. Tetap lanjut reset tanpa arsip?'))return;
           }
-          state=defaultState();hydrateThreads();activeChatId='sample';applyMusicVolume(state.musicVolume,false);saveState();syncSettingsUI();renderRules();renderDMLists();applyWallpaper();updateContactHeader();resetConversation();startActiveThread();
-          showToast(archived?'Data berhasil direset. Arsip JPG obrolan sudah diunduh.':'Data berhasil direset. Tidak ada arsip JPG yang dibuat.');
+          state=defaultState();hydrateThreads();activeChatId='sample';applyMusicVolume(state.musicVolume,false);saveState();
+          showToast(archived?'Data berhasil direset. Arsip JPG obrolan sudah diunduh. Kembali ke halaman awal…':'Data berhasil direset. Kembali ke halaman awal…');
+          setTimeout(()=>window.location.reload(),350);
         }finally{resetButton.disabled=false;}
       });
 
